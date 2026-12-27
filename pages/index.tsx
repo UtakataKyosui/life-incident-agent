@@ -2,7 +2,7 @@ import { Form, useForm } from "@void/react";
 import type { Props } from "./index.server";
 import "./style.css";
 
-export default function HomePage({ messages }: Props) {
+export default function HomePage({ messages, user, signInEnabled, signInFailed }: Props) {
   const form = useForm("/", { text: "" });
 
   return (
@@ -41,13 +41,37 @@ export default function HomePage({ messages }: Props) {
               ))}
             </ul>
           )}
-          <Form form={form} className="message-form">
-            <label htmlFor="message-text">Message</label>
-            <div className="message-fields">
-              <input id="message-text" name="text" value={form.data.text} onChange={(event) => form.setData("text", event.target.value)} required maxLength={1000} />
-              <button type="submit" disabled={form.pending}>Add message</button>
-            </div>
-          </Form>
+          {signInFailed && <p role="alert">Sign-in failed. Please try again.</p>}
+          {user ? (
+            <form className="message-form" method="post" action="/auth/logout">
+              <span>Signed in as {user.email}</span>
+              <button type="submit">Sign out</button>
+            </form>
+          ) : signInEnabled ? (
+            <a className="chatgpt-login" href="/auth/openai" data-oai-siwc-button="">
+              Continue with ChatGPT
+            </a>
+          ) : (
+            <p>ChatGPT sign-in is unavailable.</p>
+          )}
+          {user && (
+            <Form form={form} className="message-form">
+              <label htmlFor="message-text">Message</label>
+              <div className="message-fields">
+                <input
+                  id="message-text"
+                  name="text"
+                  value={form.data.text}
+                  onChange={(event) => form.setData("text", event.target.value)}
+                  required
+                  maxLength={1000}
+                />
+                <button type="submit" disabled={form.pending}>
+                  Add message
+                </button>
+              </div>
+            </Form>
+          )}
         </div>
       </section>
       <div className="ticks" aria-hidden="true"></div>
