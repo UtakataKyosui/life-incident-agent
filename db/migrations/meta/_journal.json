@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798396211328,
+      "tag": "20261227183011_mushy_pyro",
+      "breakpoints": true
+    }
+  ]
+}
