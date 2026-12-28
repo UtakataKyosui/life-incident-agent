@@ -1,0 +1,47 @@
+{
+  "cli_version": "0.14.1",
+  "checkpoint_id": "01MAXCRSFS3YXHW7QJNYRYYRVQ",
+  "session_id": "01a2b8c7-0a7e-73e2-91b2-5448fec93782",
+  "strategy": "manual-commit",
+  "created_at": "2026-12-28T03:58:07.497534Z",
+  "branch": "feat/gemini-ui",
+  "checkpoints_count": 1,
+  "save_step_count": 1,
+  "files_touched": [
+    "pages/index.server.ts",
+    "pages/index.tsx",
+    "pages/style.css"
+  ],
+  "agent": "Codex",
+  "model": "gpt-6.2-sol",
+  "turn_id": "8db75e57a345",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 396,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 97492,
+    "output_tokens": 148,
+    "api_call_count": 2
+  },
+  "session_token_usage": {
+    "input_tokens": 226832,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 6032341,
+    "output_tokens": 24948,
+    "api_call_count": 105
+  },
+  "redaction": {
+    "replacements": 52,
+    "layers": {
+      "betterleaks": 4,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 2,
+      "credentialed_uri": 0,
+      "entropy": 48,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}

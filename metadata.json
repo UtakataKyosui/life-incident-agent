@@ -1,0 +1,42 @@
+{
+  "cli_version": "0.14.1",
+  "checkpoint_id": "01MAXCRSFS3YXHW7QJNYRYYRVQ",
+  "strategy": "manual-commit",
+  "branch": "feat/gemini-ui",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "pages/index.server.ts",
+    "pages/index.tsx",
+    "pages/style.css"
+  ],
+  "sessions": [
+    {
+      "metadata": "/0/metadata.json",
+      "transcript": "/0/full.jsonl",
+      "compact_transcript": "/0/transcript.jsonl",
+      "content_hash": "/0/content_hash.txt",
+      "prompt": "/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 396,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 97492,
+    "output_tokens": 148,
+    "api_call_count": 2
+  },
+  "redaction": {
+    "replacements": 52,
+    "layers": {
+      "betterleaks": 4,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 2,
+      "credentialed_uri": 0,
+      "entropy": 48,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}
