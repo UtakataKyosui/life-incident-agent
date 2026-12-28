@@ -14,5 +14,5 @@ export const POST = defineHandler.withValidator({
   if ("error" in result) {
     return c.json({ error: result.error }, result.status);
   }
-  return result;
+  return c.json(result);
 });
