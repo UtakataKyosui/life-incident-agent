@@ -1,0 +1,44 @@
+{
+  "cli_version": "0.14.1",
+  "checkpoint_id": "01MAXCJT4HJP0DQ1844FNXRPGP",
+  "session_id": "01a2b8c7-0a7e-73e2-91b2-5448fec93782",
+  "strategy": "manual-commit",
+  "created_at": "2026-12-28T03:54:51.850401Z",
+  "branch": "feat/gemini-api",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "env.ts"
+  ],
+  "agent": "Codex",
+  "model": "gpt-6.2-sol",
+  "turn_id": "8db75e57a345",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 21649,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 199216,
+    "output_tokens": 997,
+    "api_call_count": 8
+  },
+  "session_token_usage": {
+    "input_tokens": 211128,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 4786920,
+    "output_tokens": 20961,
+    "api_call_count": 75
+  },
+  "redaction": {
+    "replacements": 52,
+    "layers": {
+      "betterleaks": 4,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 2,
+      "credentialed_uri": 0,
+      "entropy": 48,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}
